@@ -1,0 +1,166 @@
+# ===== OS / editor =====
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+*.swp
+*~
+
+# ===== Secrets / environment =====
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.pfx
+*.p12
+id_rsa
+id_rsa.*
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+ENV/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# ===== Node / JS =====
+node_modules/
+npm-debug.log*
+yarn-error.log*
+yarn-debug.log*
+.pnp.*
+
+# ===== .NET / Visual Studio =====
+bin/
+obj/
+.vs/
+packages/
+*.user
+*.suo
+*.userprefs
+
+# ===== Flutter / Android / Gradle =====
+build/
+.dart_tool/
+.gradle/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+local.properties
+
+# ===== Terraform =====
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# ===== Archives (redundant / exceed GitHub size limits) =====
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+
+# ===== Java =====
+*.class
+
+# ===== Logs / temp =====
+*.log
+
+# ===== Datasets / data files (code-only policy) =====
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.parquet
+*.feather
+*.arrow
+*.orc
+*.avro
+*.jsonl
+*.ndjson
+*.sqlite
+*.sqlite3
+*.db
+*.mat
+
+# ===== ML models / weights =====
+*.h5
+*.hdf5
+*.pb
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.pickle
+*.joblib
+*.npz
+*.npy
+*.model
+*.safetensors
+*.bin
+
+# ===== Compiled binaries / databases / archives =====
+*.dll
+*.exe
+*.pdb
+*.mdf
+*.ldf
+*.cab
+*.msi
+*.so
+*.dylib
+*.class
+
+# ===== Media (images / audio / video) =====
+*.ico
+*.cur
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tif
+*.tiff
+*.webp
+*.psd
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+*.aac
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# ===== Auto-excluded: python virtualenvs =====
+
+# ===== Auto-excluded: files > 10MB =====
+/Qualif_MCC_MR24-2/qualif_mcc_mr/.dart_tool/flutter_build/2278909d6d406afc3c5f29d0606e3b7d/app.dill
+/Qualif_MCC_MR24-2/qualif_mcc_mr/build/35f7230de2d6cfa06a9bd9725e41ea1b.cache.dill.track.dill
+/Qualif_MCC_MR24-2/qualif_mcc_mr/build/app/intermediates/compressed_assets/debug/compressDebugAssets/out/assets/flutter_assets/kernel_blob.bin.jar
+/Qualif_MCC_MR24-2/qualif_mcc_mr/build/app/intermediates/flutter/debug/flutter_assets/isolate_snapshot_data
+/Qualif_MCC_MR24-2/qualif_mcc_mr/build/app/intermediates/flutter/debug/flutter_assets/kernel_blob.bin
+/Qualif_MCC_MR24-2/qualif_mcc_mr/build/app/intermediates/incremental/debug-mergeJavaRes/zip-cache/54zVP1DJjqPx_h0MjtaeYCcKsV4=
+/Qualif_MCC_MR24-2/qualif_mcc_mr/build/app/intermediates/merged_native_libs/debug/mergeDebugNativeLibs/out/lib/arm64-v8a/libflutter.so
+/Qualif_MCC_MR24-2/qualif_mcc_mr/build/app/intermediates/merged_native_libs/debug/mergeDebugNativeLibs/out/lib/arm64-v8a/libVkLayer_khronos_validation.so
+/Qualif_MCC_MR24-2/qualif_mcc_mr/build/app/intermediates/stripped_native_libs/debug/stripDebugDebugSymbols/out/lib/arm64-v8a/libflutter.so
+/Qualif_MCC_MR24-2/qualif_mcc_mr/build/app/intermediates/stripped_native_libs/debug/stripDebugDebugSymbols/out/lib/arm64-v8a/libVkLayer_khronos_validation.so
+/Qualif_MCC_MR24-2/qualif_mcc_mr/build/app/outputs/apk/debug/app-debug.apk
+/Qualif_MCC_MR24-2/qualif_mcc_mr/build/app/outputs/flutter-apk/app-debug.apk
+/20240717 0942_Flutter_20230810 1549_Flutter_Flutter - QC (1).docx
